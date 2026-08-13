@@ -1,0 +1,14 @@
+{"type":"server-started","port":59525,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:59525/?key=4eb4f5216c1bb02e77d862894837aa1a3076d3279bb71f5d536828972c38bc88","screen_dir":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content","state_dir":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/state","idle_timeout_ms":14400000}
+{"type":"screen-added","file":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content/layout.html"}
+{"source":"user-event","type":"click","text":"A\n    \n      Left Sliding Drawer (Classic Premium)\n      Desktop: Sticky left sidebar with soft glassmorphism, elegant font pairings, and clean category separators.\n      Mobile: Activates via a smooth sliding panel (transition animation) with full-height touch targets, clean backdrops, and tap-to-close.","choice":"drawer","id":null,"timestamp":1784663872474}
+{"source":"user-event","type":"click","text":"B\n    \n      Floating Bottom Tab Bar + Overlay (Modern App Style)\n      Desktop: Thin vertical sidebar showing icons that expand to show labels on hover.\n      Mobile: A native-app-style bottom navigation bar (icons for Search, Explorer, Recent). Tapping an icon opens a beautiful full-screen overlay with smooth glassmorphism.","choice":"bottom-bar","id":null,"timestamp":1784663873570}
+{"source":"user-event","type":"click","text":"C\n    \n      Collapsible Inline Accordion (Minimalist)\n      Desktop: Grouped vertical sections with animatable chevrons and interactive tag pills.\n      Mobile: Dropdown style header navigation that smoothly expands downward inline when tapped, preserving page context underneath.","choice":"accordion","id":null,"timestamp":1784663874466}
+{"type":"screen-added","file":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content/layout-v2.html"}
+{"type":"screen-added","file":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content/layout-v3.html"}
+{"type":"screen-added","file":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content/layout-v4.html"}
+{"source":"user-event","type":"click","text":"📁 03 - Certifications","choice":"drawer","id":null,"timestamp":1784664261878}
+{"source":"user-event","type":"click","text":"📁 03 - Certifications","choice":"drawer","id":null,"timestamp":1784664262529}
+{"source":"user-event","type":"click","text":"📁 03 - Certifications","choice":"drawer","id":null,"timestamp":1784664266786}
+{"source":"user-event","type":"click","text":"📁 03 - Certifications","choice":"bottom-bar","id":null,"timestamp":1784664272213}
+{"type":"screen-added","file":"/home/blitzcipher/Projects/vault-site/.superpowers/brainstorm/custom-1784663825/content/layout-v5.html"}
+{"source":"user-event","type":"click","text":"📁 CTF Writeups","choice":"drawer","id":null,"timestamp":1784664373802}

@@ -19,6 +19,7 @@ import Footer from "./Footer"
 import StatusBar from "./StatusBar"
 import Quote from "./Quote"
 import Mcq from "./Mcq"
+import Flashcard from "./Flashcard"
 import DesktopOnly from "./DesktopOnly"
 import MobileOnly from "./MobileOnly"
 import RecentNotes from "./RecentNotes"
@@ -48,6 +49,7 @@ export {
   StatusBar,
   Quote,
   Mcq,
+  Flashcard,
   DesktopOnly,
   MobileOnly,
   RecentNotes,

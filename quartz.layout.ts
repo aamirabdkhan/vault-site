@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [Component.Mcq()],
+  afterBody: [Component.Mcq(), Component.Flashcard()],
   footer: Component.StatusBar(),
 }
 
